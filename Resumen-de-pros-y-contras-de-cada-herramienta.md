@@ -13,11 +13,18 @@ Cypress ofrece una interfaz de usuario visual para ver las pruebas en ejecución
 
 Cypress tiene una comunidad activa y documentación detallada, que facilita el aprendizaje y la resolución de problemas.
 
+### Soporte para Pruebas en Navegadores Múltiples:
+
+Cypress ofrece soporte para múltiples navegadores como Chrome y Firefox.
+
+### Configuración:
+
+La instalación inicial se puede realizar en cuestión de minutos, lo que permite a los equipos comenzar a escribir pruebas rápidamente.
+
 ## Contras:
 
 ### Tiempos de ejecución:
 Al momento de ejecutar las pruebas se puede tornar "lenta" la ejecución de pruebas y la visualización se percibe con bastante latencia. 
-
 
 # Kraken
 ## Pros:
