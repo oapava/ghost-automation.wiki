@@ -156,7 +156,6 @@
 |                             | 12. ingresar a la tag creada                          |          |           |
 |                             | 13. validar que el post este asociado a la tag creada |          |           |
 |                             |                                                       |          |           |
-
 | Creación y gestión de páginas | 1. Hacer Login                                                        | Pablo   | 17        |
 |               | 2. Ingresar al modulo de Pages                                        |          |           |
 |               | 3. Seleccionar Nueva Pagina                                           |          |           |
