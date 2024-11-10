@@ -167,4 +167,12 @@
 |                             | 8. Eliminar member                                    |          |           |
 |                             | 9. Verificar que se elimino el member                 |          |           |
 |                             |                                                       |          |           |
-| Ver página web              |                                                       | Pablo    |           |
+| Ver página web              | 1. Hacer login                                        | Pablo    | 19        |
+|                             | 2. Ingresar al modulo de ver sitio                    |          |           |
+|                             | 3. Verificar que existe la pagina about               |          |           |
+|                             |                                                       |          |           |
+| Ver página web              | 1. Hacer login                                        | Pablo    | 20        |
+|                             | 2. Crear post                                         |          |           |
+|                             | 3. Ingresar al modulo de ver sitio                    |          |           |
+|                             | 4. Verificar que existe el post creado en la pagina   |          |           |
+|                             |                                                       |          |           |
