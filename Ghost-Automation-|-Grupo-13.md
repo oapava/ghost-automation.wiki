@@ -156,14 +156,26 @@
 |                             | 12. ingresar a la tag creada                          |          |           |
 |                             | 13. validar que el post este asociado a la tag creada |          |           |
 |                             |                                                       |          |           |
-| Gestión de usuarios y roles | 1. Hacer login                                        | Pablo    | 17        |
+
+| Creación y gestión de páginas | 1. Hacer Login                                                        | Pablo   | 17        |
+|               | 2. Ingresar al modulo de Pages                                        |          |           |
+|               | 3. Seleccionar Nueva Pagina                                           |          |           |
+|               | 4. Ingresar un titulo a la pagina                                     |          |           |
+|               | 5. Añadir un tag a la pagina |          |           |
+|               | 6. Publicar Page                                                      |          |           |
+|               | 7. Dar el final review                                                |          |           |
+|               | 8. Confirmar la publicación                                           |          |           |
+|               | 9. Verificar que el tag se creo en la pagina                                           |          |           |
+
+
+| Gestión de usuarios y roles | 1. Hacer login                                        | Pablo    | 18        |
 |                             | 2. Ingresar al modulo de Members                      |          |           |
 |                             | 3. Seleccionar New member                             |          |           |
 |                             | 4. Ingresar Nombre, Email                             |          |           |
 |                             | 5. Guardar Member                                     |          |           |
 |                             | 6. Verificar la creación del member creado            |          |           |
 |                             |                                                       |          |           |
-| Gestión de usuarios y roles | 1. Hacer login                                        | Pablo    | 18        |
+| Gestión de usuarios y roles | 1. Hacer login                                        | Pablo    | 19        |
 |                             | 2. Ingresar al modulo de Members                      |          |           |
 |                             | 3. Seleccionar New member                             |          |           |
 |                             | 4. Ingresar Nombre, Email                             |          |           |
@@ -173,11 +185,6 @@
 |                             | 8. Eliminar member                                    |          |           |
 |                             | 9. Verificar que se elimino el member                 |          |           |
 |                             |                                                       |          |           |
-| Ver página web              | 1. Hacer login                                        | Pablo    | 19        |
-|                             | 2. Verificar que existe la visualización de la pagina |          |           |
-|                             |                                                       |          |           |
 | Ver página web              | 1. Hacer login                                        | Pablo    | 20        |
-|                             | 2. Crear post                                         |          |           |
-|                             | 3. Ingresar al modulo de ver sitio                    |          |           |
-|                             | 4. Verificar que existe el post creado en la pagina   |          |           |
+|                             | 2. Verificar que existe la visualización de la pagina |          |           |
 |                             |                                                       |          |           |
