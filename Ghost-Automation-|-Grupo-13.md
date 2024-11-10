@@ -52,10 +52,11 @@
 |                               | 5. Eliminar post                                            |          |           |
 |                               | 6. Regresar al módulo de post                               |          |           |
 |                               |                                                             |          |           |
-| Creacion y gestion de publicaciones | 1. Hacer Login                                              | Edwin    | 7         |
+| Creacion y gestion de publicaciones | 1. Hacer Login                                        | Edwin    | 7         |
 |                               | 2. Ingresar al módulo de Post                               |          |           |
-|                               | 3. Filtrar para ver solo los post públicos                  |          |           |
-|                               | 4. Ver posts                                                |          |           |
+|                               | 3. Ir a la sección de post publicados                       |          |           |
+|                               | 4. Eliminar el ultimo post publicado                        |          |           |
+|                               | 5. Volver a los post publicados.                            |          |           |
 |                               |                                                             |          |           |
 | Creacion y gestion de publicaciones | 1. Hacer Login                                              | Edwin    | 8         |
 |                               | 2. Ingresar al módulo de Post                               |          |           |
@@ -67,9 +68,14 @@
 |                               | 8. Ver Post                                                 |          |           |
 |                               |                                                             |          |           |
 | Creacion y gestion de publicaciones | 1. Hacer Login                                              | Edwin    | 9         |
-|                               | 2. Ingresar al módulo de Post                               |          |           |
-|                               | 3. Filtrar para ver solo los post futuros                   |          |           |
-|                               | 4. Ver posts                                                |          |           |
+|                               | 2. Ingresar al módulo de Post                              |          |           |
+|                               | 3. Seleccionar New Post                                    |          |           |
+|                               | 4. Ingresar un título al Post.                             |          |           |
+|                               | 5. Ingresar contenido a la Post en HTML                    |          |           |
+|                               | 6. Publicar Post                                            |          |           |
+|                               | 7. Dar el final review                                      |          |           |
+|                               | 8. Confirmar la publicación                                 |          |           |
+|                               | 9. Ver el Post nueva                                      |          |           |
 |                               |                                                             |          |           |
 | Creacion y gestion de páginas | 1. Hacer Login                                              | Edwin    | 10        |
 |                               | 2. Ingresar al módulo de Pages                              |          |           |
