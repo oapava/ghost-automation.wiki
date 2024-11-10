@@ -166,8 +166,6 @@
 |               | 7. Dar el final review                                                |          |           |
 |               | 8. Confirmar la publicación                                           |          |           |
 |               | 9. Verificar que el tag se creo en la pagina                                           |          |           |
-
-
 | Gestión de usuarios y roles | 1. Hacer login                                        | Pablo    | 18        |
 |                             | 2. Ingresar al modulo de Members                      |          |           |
 |                             | 3. Seleccionar New member                             |          |           |
