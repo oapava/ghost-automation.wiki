@@ -162,5 +162,5 @@
 |                                     |                                                                                                   | 7. Ingresar al Member creado                                      |          |               |
 |                                     |                                                                                                   | 8. Eliminar miembro                                               |          |               |
 |                                     |                                                                                                   | 9. Verificar que se eliminó el miembro                            |          |               |
-| Ver página web                      | Verificar que la página web esté accesible después de hacer login.                                | 1. Hacer login                                                    | Pablo    | 20            |
+| Cambiar nombre de sitio web         | Cambiar nombre de sitio web                                | 1. Hacer login                                                    | Pablo    | 20            |
 |                                     |                                                                                                   | 2. Verificar que existe la visualización de la página             |          |               |
