@@ -163,9 +163,8 @@
 |                                     |                                                                                                   | 8. Eliminar miembro                                               |          |               |
 |                                     |                                                                                                   | 9. Verificar que se eliminó el miembro                            |          |               |
 | Cambiar nombre de sitio web         | Cambiar nombre de sitio web       | 1. Hacer login                                                    | Pablo    | 20            |
-|                                     |                                   | 2. Verificar que existe la visualización de la página             |          |               |
-|                                     |                                   | 3. Ir a Configuración del sitio                                   |          |               |
-|                                     |                                   | 4. Seleccionar la opción "General"                                |          |               |
+|                                     |                                   | 2. Ir a Configuración del sitio                                   |          |               |
+|                                     |                                   | 3. Seleccionar la opción "General"                                |          |               |
 |                                     |                                   | 5. Editar el campo de "Título del sitio"                          |          |               |
 |                                     |                                   | 6. Guardar los cambios                                            |          |               |
 |                                     |                                   | 7. Confirmar el cambio en la página principal                     |          |               |
