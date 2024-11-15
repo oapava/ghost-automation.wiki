@@ -165,6 +165,6 @@
 | Cambiar nombre de sitio web         | Cambiar nombre de sitio web       | 1. Hacer login                                                    | Pablo    | 20            |
 |                                     |                                   | 2. Ir a Configuración del sitio                                   |          |               |
 |                                     |                                   | 3. Seleccionar la opción "General"                                |          |               |
-|                                     |                                   | 5. Editar el campo de "Título del sitio"                          |          |               |
-|                                     |                                   | 6. Guardar los cambios                                            |          |               |
-|                                     |                                   | 7. Confirmar el cambio en la página principal                     |          |               |
+|                                     |                                   | 4. Editar el campo de "Título del sitio"                          |          |               |
+|                                     |                                   | 5. Guardar los cambios                                            |          |               |
+|                                     |                                   | 6. Confirmar el cambio en la página principal                     |          |               |
