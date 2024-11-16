@@ -1,76 +1,27 @@
 # Comparación de Herramientas de Pruebas E2E: Cypress y Kraken
 
-## Cypress
-Cypress es una herramienta de pruebas E2E enfocada en aplicaciones web, conocida por su configuración sencilla y experiencia interactiva. 
-
-### Pros
-- **Fácil Configuración y Uso**  
-  Cypress se instala rápidamente y no necesita muchas dependencias adicionales.
-
-- **Interfaz de Usuario Interactiva**  
-  Ofrece una interfaz visual para ver las pruebas en ejecución en tiempo real, permitiendo depurar fácilmente al observar el DOM y las solicitudes de red.
-
-- **Documentación y Comunidad Activa**  
-  Cypress tiene una amplia documentación y una comunidad activa, facilitando el aprendizaje y la resolución de problemas.
-
-- **Soporte para Pruebas en Múltiples Navegadores**  
-  Compatible con Chrome, Firefox y Edge, lo que permite realizar pruebas en diferentes navegadores para mayor cobertura.
-
-- **Instalación Rápida**  
-  Su instalación inicial puede completarse en pocos minutos, permitiendo a los equipos comenzar a escribir pruebas rápidamente.
-
-- **Automatización de Pruebas Compleja**  
-  Cypress permite automatizar flujos de prueba complejos y hacer simulaciones de eventos de usuario avanzados.
-
-- **Snapshots Automáticos**  
-  Durante la ejecución de pruebas, Cypress toma capturas de pantalla automáticamente para cada paso, lo que facilita el análisis en caso de errores.
-
-### Contras
-- **Tiempos de Ejecución**  
-  Las pruebas pueden ser lentas cuando se ejecutan secuencialmente, especialmente en suites de pruebas grandes, lo que puede generar latencia en la visualización.
-
-- **Limitación en Pruebas Móviles**  
-  Aunque Cypress es ideal para aplicaciones web, actualmente no soporta pruebas en aplicaciones móviles nativas.
-
-- **Dependencia en JavaScript**  
-  Cypress está diseñado principalmente para proyectos en JavaScript, lo cual puede ser una limitación si el equipo utiliza múltiples lenguajes de programación.
-
-- **Restricciones en Pruebas de APIs Externas**  
-  Cypress tiene algunas limitaciones al realizar pruebas sobre APIs externas, ya que fue diseñado principalmente para pruebas de front-end.
-
----
-
-## Kraken
-Kraken es una herramienta de pruebas E2E flexible que destaca por su compatibilidad tanto con aplicaciones web como móviles y por su soporte para el lenguaje Gherkin.
-
-### Pros
-- **Soporte para Pruebas Web y Móviles**  
-  Aunque en este caso solo se utilizó para web, Kraken permite ejecutar pruebas en aplicaciones móviles, lo cual es útil para proyectos multiplataforma.
-
-- **Lenguaje Natural con Gherkin**  
-  La integración con Gherkin facilita la escritura y comprensión de pruebas en lenguaje natural, lo cual es ideal para equipos de desarrollo y negocio.
-
-- **Ejecución Rápida y Eficiente**  
-  La ejecución de pruebas en Kraken es fluida, con tiempos de carga rápidos y una interfaz gráfica amigable para flujos complejos.
-
-- **Flexibilidad en la Personalización**  
-  Kraken permite a los usuarios personalizar los scripts de prueba según las necesidades específicas del proyecto, adaptándose bien a escenarios diversos.
-
-- **Soporte para Multilenguaje**  
-  Kraken permite escribir pruebas en varios lenguajes de programación, lo cual es útil si el equipo usa otros lenguajes además de JavaScript.
-
-### Contras
-- **Dependencias Adicionales para la Instalación**  
-  Kraken requiere de varias dependencias adicionales para funcionar correctamente, lo cual puede complicar la configuración inicial y su integración en entornos complejos.
-
-- **Documentación Limitada**  
-  La documentación de Kraken es menos extensa, lo cual puede dificultar su uso en casos específicos o complejos.
-
-- **Interfaz de Usuario Limitada**  
-  La interfaz visual es básica en comparación con Cypress, lo cual puede hacer que la depuración y el análisis en tiempo real sean menos intuitivos.
-
-- **Compatibilidad de Navegadores**  
-  Kraken tiene una compatibilidad de navegadores algo limitada en comparación con Cypress, lo cual puede afectar la cobertura de pruebas.
-
-- **Complejidad en Configuración de Dispositivos Móviles**  
-  Aunque soporta pruebas en dispositivos móviles, la configuración puede ser compleja y requiere experiencia adicional para lograr una integración completa y fluida.
+| Característica                            | **Cypress**                                                                                         | **Kraken**                                                                                          |
+|--------------------------------------------|-----------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| **Fácil Configuración y Uso**              | **Pro**: Rápida instalación, no requiere dependencias adicionales.                                  | **Contra**: Requiere dependencias adicionales, lo que puede complicar la configuración inicial.      |
+|                                            | **Contra**: En proyectos más complejos, puede requerir configuraciones adicionales.                 | **Pro**: Buena flexibilidad al configurarse para distintos entornos y proyectos.                    |
+| **Interfaz de Usuario Interactiva**        | **Pro**: Visualización en tiempo real de las pruebas, fácil depuración.                             | **Contra**: Interfaz básica, no tan intuitiva, especialmente para depuración en tiempo real.         |
+|                                            | **Contra**: La interfaz puede volverse difícil de manejar en proyectos grandes.                      | **Pro**: Rápida ejecución y manejo eficiente de pruebas.                                            |
+| **Documentación y Comunidad**              | **Pro**: Amplia documentación y comunidad activa.                                                   | **Contra**: Documentación limitada, lo que puede hacer más difícil la resolución de problemas.       |
+|                                            | **Contra**: Algunas soluciones pueden no estar bien documentadas.                                   | **Pro**: La comunidad activa ofrece respaldo, aunque en menor medida que Cypress.                   |
+| **Soporte para Múltiples Navegadores**     | **Pro**: Compatible con Chrome, Firefox y Edge, garantizando cobertura de navegador.                | **Contra**: Compatibilidad de navegadores más limitada en comparación con Cypress.                   |
+|                                            | **Contra**: No todos los navegadores están igualmente soportados en todas las versiones.            | **Pro**: Aún cubre varios navegadores, pero con limitaciones.                                        |
+| **Automatización de Pruebas Complejas**    | **Pro**: Permite automatizar flujos complejos y simular eventos avanzados de usuario.               | **Pro**: Admite flujos complejos y puede personalizar los scripts de prueba según el proyecto.       |
+|                                            | **Contra**: Las pruebas pueden volverse lentas si son demasiado complejas.                          | **Contra**: Requiere conocimientos adicionales para configurar flujos complejos.                    |
+| **Snapshots Automáticos**                  | **Pro**: Toma capturas de pantalla automáticamente, facilitando el análisis.                        | **Contra**: No tiene una función de snapshots automáticos tan robusta como Cypress.                 |
+|                                            | **Contra**: La cantidad de imágenes puede volverse difícil de gestionar.                            | **Pro**: Ofrece flexibilidad en el manejo de resultados, pero sin la automatización de Cypress.      |
+| **Tiempos de Ejecución**                   | **Pro**: Rápido en pruebas aisladas.                                                                | **Pro**: Ejecución rápida de pruebas, con tiempos de carga eficientes.                              |
+|                                            | **Contra**: Las pruebas pueden volverse lentas cuando se ejecutan secuencialmente.                   | **Contra**: La ejecución puede volverse lenta en escenarios complejos si no está bien optimizada.    |
+| **Limitación en Pruebas Móviles**          | **Pro**: Ideal para pruebas web.                                                                    | **Pro**: Soporta pruebas en dispositivos móviles, ideal para proyectos multiplataforma.             |
+|                                            | **Contra**: No soporta pruebas nativas en dispositivos móviles.                                     | **Contra**: Configuración de pruebas móviles más compleja y requiere experiencia adicional.         |
+| **Dependencia en JavaScript**              | **Pro**: Perfecto para proyectos que ya usan JavaScript.                                             | **Pro**: Compatible con múltiples lenguajes, no solo JavaScript.                                     |
+|                                            | **Contra**: Limita su uso si el proyecto usa otros lenguajes de programación.                        | **Contra**: La integración con lenguajes fuera de JavaScript puede requerir más esfuerzo.            |
+| **Restricciones en Pruebas de APIs**       | **Pro**: Bueno para pruebas centradas en la interfaz de usuario.                                    | **Pro**: Flexible y permite integración con APIs, aunque con más complejidad en la configuración.    |
+|                                            | **Contra**: Limitado para pruebas de APIs externas.                                                 | **Contra**: Las pruebas de APIs pueden ser más complejas de configurar que en Cypress.              |
+| **Dependencias para la Instalación**      | **Pro**: Requiere pocas dependencias, fácil de instalar y configurar.                               | **Contra**: Requiere varias dependencias adicionales, lo que puede complicar la integración.         |
+| **Configuración y Personalización del Reporte** | **Pro**: Genera reportes fáciles de interpretar, con integración con CI/CD.                        | **Contra**: La configuración del reporte es más compleja y menos intuitiva, requiere personalización. |
+|                                            | **Contra**: Poca flexibilidad en la personalización del reporte.                                    | **Pro**: Gran flexibilidad para personalizar reportes según las necesidades del proyecto.            |
