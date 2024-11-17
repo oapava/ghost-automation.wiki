@@ -1,4 +1,4 @@
-# Listado de funcionalidades
+# Listado de Escenarios 
 
 | Funcionalidad    | Descripción                                                             | Escenario                                                          | Asignado      | Identificador | Herramienta |
 |------------------|-------------------------------------------------------------------------|--------------------------------------------------------------------|---------------|---------------|-------------|
