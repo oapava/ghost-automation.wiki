@@ -62,7 +62,7 @@
 |                  |                                                                        | 9. Click en ver post                                               |               |              |             |
 |                  |                                                                        | 10. Validar que el post contenga el contenido y el título          |               |              |             |
 | Crear Post       | Crear un Post en draft, agregar contenido en markdown y guardar        | 1. Navegar a la página <URLBASE>                                   | Pablo         | 3            | Kraken      |
-|                  |                                                                        | 2. Iniciar sesión en Ghost usando <USERNAME> y <PASSWORD>          |               |              |             |
+|                  |                                                                        | 2. Iniciar sesión en Ghost usando                                  |               |              |             |
 |                  |                                                                        | 3. Haz clic en el enlace de publicaciones (posts)                  |               |              |             |
 |                  |                                                                        | 4. Haz clic en el botón de nueva publicación                       |               |              |             |
 |                  |                                                                        | 5. Introducir título inicial "Título desde Kraken error"           |               |              |             |
@@ -72,13 +72,13 @@
 |                  |                                                                        | 9. Publicar y confirmar                                            |               |              |             |
 |                  |                                                                        | 10. Validar título y contenido en publicación                      |               |              |             |
 | Eliminar Post    | Eliminar un post publicado en la versión 4.5                           | 1. Navegar a la página <URLBASE>                                   | Harold        | 4            | Kraken      |
-|                  |                                                                        | 2. Iniciar sesión en Ghost usando <USERNAME> y <PASSWORD>          |               |              |             |
+|                  |                                                                        | 2. Iniciar sesión en Ghost usando                                  |               |              |             |
 |                  |                                                                        | 3. Crear un post con el título "Publish post and deleted"          |               |              |             |
 |                  |                                                                        | 4. Publicar el post                                                |               |              |             |
 |                  |                                                                        | 5. Eliminar y confirmar la eliminación                             |               |              |             |
 |                  |                                                                        | 6. Verificar que ya no existe el post                              |               |              |             |
 | Crear Post       | Crear un Post con contenido HTML                                       | 1. Navegar a la página <URLBASE>                                   | Harold        | 9            | Kraken      |
-|                  |                                                                        | 2. Iniciar sesión en Ghost usando <USERNAME> y <PASSWORD>          |               |              |             |
+|                  |                                                                        | 2. Iniciar sesión en Ghost                                         |               |              |             |
 |                  |                                                                        | 3. Crear un post con el título "Post para HTML"                    |               |              |             |
 |                  |                                                                        | 4. Añadir una tarjeta HTML                                         |               |              |             |
 |                  |                                                                        | 5. Publicar el post                                                |               |              |             |
