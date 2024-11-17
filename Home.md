@@ -1,4 +1,4 @@
-# Proyecto de automatización Grupo 13
+# Proyecto de automatización Ghost | Grupo 13
 A continuación se encuentran las principales secciones de la Wiki:
 
 1. Listado de (20) funcionalidades y escenarios realizados con Kraken y Cypress para GhostV5.96
