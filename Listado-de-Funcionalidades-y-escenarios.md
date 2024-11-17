@@ -1,4 +1,15 @@
-# Listado de funcionalidades
+# Listado de Funcionalidades
+
+| Funcionalidad|Descripción |
+|-------------|------------|
+|Crea Post| Esta es una de las principales funcionalidades de Ghost y permite crear un post con contenido básico con textos y recursos audiovisuales como imágenes o videos.|
+|Eliminar Post| Esta funcionalidad permite eliminar algunos de los post existentes dentro de Ghost|
+|Creación de Tags| Esta funcionalidad permite crear un tag que funciona como un clasificador para Páginas o Post.|
+|Crear Page| Esta funcionalidad permite la creación de una página, las páginas son recursos de contenido que pueden incluir elementos audiovisuales. A diferencia  de los Post, estos están orientados a mostrarse en una sola página y no como varias entradas de contenido.|
+|Cambiar nombre del sitio web| Esta funcionalidad permite modificar el título del sitio web como tal, con este título será identificado en los diferentes motores de búsqueda.|
+
+
+# Listado de Escenarios
 
 | Funcionalidad                       | Descripción                                                                                       | Escenario                                                         | Asignado | Identificador |
 |-------------------------------------|---------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|----------|---------------|
