@@ -4,16 +4,19 @@
 
 ![image](https://github.com/user-attachments/assets/ae51bbf5-9ee4-4af9-8432-5d6871111e4a)
 
-2. Selecciona la opción de **browse manually** y busca en el repositorio descargado la carpeta **cypress-e2e**
+2. Selecciona la opción de **browse manually** y busca en el repositorio descargado la carpeta **cypress-e2e**. Dentro tendras dos carpetas que se seleccionara de acuerdo a la versión de Ghost que se vaya a probar.
 
-![image](https://github.com/user-attachments/assets/3b091e28-0977-4b94-ad0a-fa5e6f04f28c)
+![image](https://github.com/user-attachments/assets/081e9d8e-835d-45ae-a958-f574e29b7fa2)
 
-3. Selecciona **E2ETesting**
+3. Para el ejemplo se selecciono la versión 5, luego de esto seleccionamos la opcion **E2ETesting**.
 
-![image](https://github.com/user-attachments/assets/ef8c711b-0576-4615-8275-a747b4375722)
+![image](https://github.com/user-attachments/assets/f02299a5-fe1e-44e2-8ba4-fb886beac8bb)
 
 4. Selecciona el navegador de preferencia donde se ejecutaran las pruebas y se mostrara una ventana como la siguiente
 
-![image](https://github.com/user-attachments/assets/f2008461-7b6d-4f09-bff7-882f498a1669)
+![image](https://github.com/user-attachments/assets/e1c343d0-aecd-41d6-86e2-5919f982462a)
 
 5. Selecciona el archivo de test `.cy.js` que se va a probar y se iniciara el proceso de ejecución de los test
+
+![image](https://github.com/user-attachments/assets/9d3ecad9-74d4-4503-845e-fdad43fe640b)
+
