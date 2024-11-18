@@ -7,4 +7,6 @@ A continuación se encuentran las principales secciones de la Wiki:
 4. [Pro y Contra de Herramientas de regresión visual (ResembleJS, PixelMatch)](https://github.com/oapava/ghost-automation/wiki/Pros-y-contras-herramientas-de-regresi%C3%B3n-visual)
 5. [Issues de regresión visual reportados con el formato en GitHub](https://github.com/oapava/ghost-automation/issues)
 6. Video Explicación regresión visual (Semana 6)
-7. Link a las estrategias de Pruebas
+7. Link a las estrategias de Pruebas:
+- [Estrategia 1](https://uniandes-my.sharepoint.com/:w:/r/personal/o_pava_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BA9231B7C-4FC8-4516-97C1-892CDDE1819D%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true&wdOrigin=OUTLOOK-METAOS.FILEBROWSER.FILES-HOME)
+- [Estrategia 2](https://uniandes-my.sharepoint.com/:w:/r/personal/o_pava_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B70DABB83-9548-416B-9C88-CE5B57AD3A3F%7D&file=estrategia-pruebas-2.docx&action=default&mobileredirect=true&wdOrigin=OUTLOOK-METAOS.FILEBROWSER.FILES-HOME)
