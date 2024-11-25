@@ -59,6 +59,30 @@ El problema identificado durante la ejecución de las pruebas en Cypress radica 
 
 Esta situación no solo afecta la continuidad del proceso de pruebas, sino que también impide obtener resultados consistentes, ya que los logs y registros esenciales se pierden debido al fallo crítico del sistema. Este inconveniente representa un riesgo significativo para la validación del software, limitando la cobertura de pruebas y dificultando la identificación de posibles defectos en escenarios de gran escala.
 
+# Problemas con Cypress y Gran Volumen de Tags
+
+Durante la ejecución de pruebas con Cypress en un entorno donde existe una cantidad significativa de tags creados, surgen varios problemas que afectan tanto la validación de datos como la estabilidad de las pruebas. Este comportamiento puede ser atribuido a varios factores inherentes al manejo de datos voluminosos y las limitaciones de las herramientas de automatización:
+
+## 1. Problemas de Rendimiento
+Cuando la base de datos contiene una gran cantidad de tags, las operaciones de consulta y validación tienden a ser más lentas. Cypress, al interactuar con la interfaz de usuario para manipular o verificar estos datos, incrementa el tiempo de ejecución debido a la carga adicional que implica procesar listas extensas. Esto puede provocar tiempos de espera excesivos o errores en las pruebas si los tiempos máximos configurados se exceden.
+
+## 2. Validaciones Inconsistentes
+La presencia de un gran número de tags puede generar conflictos al momento de realizar validaciones específicas, como verificar la unicidad de un tag o relacionar un post con un tag particular. Dado que los datos masivos pueden incluir entradas similares o redundantes, el sistema puede devolver resultados inconsistentes, dificultando la determinación de errores reales y aumentando la probabilidad de falsos positivos o falsos negativos en las pruebas.
+
+## 3. Sobrecarga de Recursos
+Cypress, al registrar capturas de pantalla, videos y logs detallados durante las pruebas, incrementa significativamente el consumo de recursos del sistema, especialmente en pruebas prolongadas o con datos extensos. Esto puede derivar en problemas de memoria insuficiente, interrupciones en la ejecución y pérdida de resultados de pruebas críticas.
+
+## 4. Complejidad de Depuración
+La gestión de grandes cantidades de datos, combinada con problemas de rendimiento, complica la depuración de errores. Identificar la causa raíz de fallos en pruebas de validación masiva puede ser desafiante debido al volumen de datos involucrados y la dificultad de replicar escenarios con precisión.
+
+---
+
+## Impacto en la Calidad de las Pruebas
+Este problema limita la eficacia de Cypress en escenarios donde es necesario trabajar con grandes volúmenes de datos dinámicos, como tags en Ghost. Las pruebas no solo se vuelven menos eficientes, sino que también presentan riesgos de no detectar defectos críticos relacionados con la usabilidad, escalabilidad y validación de datos.
+
+Aunque Cypress es una herramienta potente para pruebas de UI y E2E, estos desafíos subrayan la necesidad de estrategias adicionales, como segmentación de datos, optimización del entorno de pruebas, y complementación con herramientas especializadas para manejar grandes volúmenes de información.
+
+
 ---
 
 # Conclusión
