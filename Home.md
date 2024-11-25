@@ -10,3 +10,5 @@ A continuación se encuentran las principales secciones de la Wiki:
 7. Link a las estrategias de Pruebas:
 - [Estrategia 1](https://uniandes-my.sharepoint.com/:w:/g/personal/o_pava_uniandes_edu_co/EXwbI6nITxZFl8GJLN3hgZ0BpSUK0K56oy9lceUzXaG88A?e=PafxxB)
 - [Estrategia 2](https://uniandes-my.sharepoint.com/:w:/g/personal/o_pava_uniandes_edu_co/EYO72nBIlWtBnIjOW1etOj8Bl15TUb8BMTRdAmC1SnZVRA?e=cQJvI6)
+# Entrega documento semana 7
+1. [Descripción de las estrategias para generación de pruebas con datos aleatorios](W7-‐-Descripción-de-las-estrategias-para-generación-de-pruebas-con-datos-aleatorios)
