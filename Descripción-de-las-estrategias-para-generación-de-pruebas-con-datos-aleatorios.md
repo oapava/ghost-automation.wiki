@@ -34,8 +34,12 @@ En esta estrategia, utilizamos la API de **Mockaroo** para generar datos durante
 
 ---
 
-## 3. Datos aleatorios
-Para los datos completamente aleatorios, utilizamos la librería **Faker**. Esta herramienta genera datos al azar en tiempo de ejecución, proporcionando valores únicos para cada prueba. Faker es ideal para probar la robustez del sistema ante entradas impredecibles, simulando escenarios realistas donde los usuarios podrían proporcionar información no estándar.
+## 3. Aleatorios
+
+Para los datos completamente aleatorios, utilizamos la librería **Faker**. Esta herramienta genera datos al azar en tiempo de ejecución, proporcionando valores únicos para cada prueba y no requiere de un contexto específico. 
+
+**Faker** es ideal para probar la robustez del sistema ante entradas impredecibles, ya que simula escenarios realistas donde los usuarios podrían proporcionar información no estándar. Aunque no garantiza la coherencia como los datos a-priori, es especialmente útil para descubrir errores en validaciones y manejar datos inesperados.
+
 
 ### Beneficios:
 - Simula escenarios realistas y no controlados, similares al uso en producción.
